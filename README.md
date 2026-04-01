@@ -1,4 +1,4 @@
-# **Data Preprocessing and Visualization Script**
+# **Data Preprocessing & Visualization Script**
 
 This repository contains a Python script designed for data preprocessing, visualization, and feature engineering in machine learning projects. The script automates the loading, cleaning, and preparation of datasets for downstream analysis.
 
